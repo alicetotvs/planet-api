@@ -5,4 +5,4 @@ generate:
   chi-server: true
 compatibility:
     apply-chi-middleware-first-to-last: true
-output: ../internal/api/api.gen.go
+output: ../internal/planet/api.gen.go
